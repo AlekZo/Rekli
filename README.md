@@ -126,7 +126,8 @@ configurations; use a currently supported Groq model for new dictation.
 - After Stop, **both compact and detailed panels show an estimated countdown**, such as `~7s`. It uses recording length and the latest successful timings for the selected model on your PC, with an allowance for initial model loading. It learns as you dictate. In progressive mode it estimates only pending/in-flight audio. If the estimate expires, the panel says **Still working…** and stays visible until transcription actually finishes. The countdown is an estimate, not a completion guarantee.
 - **Progressive typing** can insert completed phrases while you speak when using a local model. Disable it in **Settings → Behavior** to receive the text after Stop instead.
 - Cancel discards remaining audio. It cannot undo phrases that have already been inserted.
-- Text is inserted through clipboard paste or simulated keystrokes. If delivery fails, use **Copy undelivered text** or, when safe, **Retry undelivered text** from the tray menu.
+- Each recording can run for up to **10 minutes**. At the limit, Rekli stops capture and starts transcription automatically so the captured audio is retained.
+- Text is inserted through clipboard paste or simulated keystrokes. For longer clipboard pastes, Rekli leaves the transcript on the clipboard longer before restoring the previous clipboard contents. If delivery fails, use **Copy undelivered text** or, when safe, **Retry undelivered text** from the tray menu.
 
 The overlay avoids activating the target window. Protected fields, secure desktops, elevated applications, and some custom controls may reject simulated input.
 
